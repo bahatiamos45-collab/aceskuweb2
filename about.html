@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — ACES-KU</title>
+  <link rel="icon" href="aces.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --aces-green: #0B8043;
+      --saffron: #FFA500;
+      --muted: #555;
+      --bg: #ffffff;
+      --max-width: 1100px;
+      font-family: 'Poppins','Roboto',sans-serif;
+    }
+
+    body{margin:0;background:var(--bg);color:var(--muted);line-height:1.6}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+
+    header.site-header{background:linear-gradient(90deg,var(--aces-green) 0%, var(--saffron) 100%);color:#fff}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+    .brand{display:flex;align-items:center;gap:0.75rem}
+    .brand img{height:48px;width:48px;background:#fff;border-radius:8px;padding:4px}
+    .brand h1{margin:0;font-size:1.15rem;font-weight:700;color:#fff}
+    nav ul{list-style:none;display:flex;gap:0.5rem;margin:0;padding:0}
+    nav a{color:#fff;text-decoration:none;padding:0.5rem 0.65rem;border-radius:8px;font-weight:500}
+    nav a:hover{background:rgba(255,255,255,0.2);color:var(--saffron)}
+    nav a.active{background:rgba(255,255,255,0.25)}
+
+    .hero{padding:2.5rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:2rem}
+    .hero-card{background:#fff;padding:1.5rem;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,0.06);flex:1;min-width:280px}
+    .hero-card h2{margin:0 0 .5rem;color:var(--aces-green)}
+    .hero-card p{margin:0 0 1rem;color:var(--muted)}
+    .hero img{flex:1;max-width:500px;width:100%;border-radius:16px;object-fit:cover}
+
+    section{margin-top:1.5rem}
+    .card{background:#fff;padding:1.25rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    h1,h2{color:var(--aces-green)}
+
+    footer.site-footer{background:#0f0f0f;color:#ddd;padding:1.25rem 0;margin-top:2rem}
+    footer a{color:var(--saffron);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <div class="brand">
+        <img src="aces.png" alt="ACES-KU logo" />
+        <div>
+          <h1>ACES-KU</h1>
+          <div style="font-size:0.85rem;color:#fff">Association of Civil Engineering Students</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="executives.html">Executive Committee</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h2>About ACES-KU</h2>
+        <p>Bridging academia and industry — preparing civil engineering students for careers through mentorships, projects, collaborations and research.</p>
+      </div>
+      <img src="aces200.jpg" alt="ACES-KU Members">
+    </section>
+
+    <section class="card">
+      <h1>Who We Are</h1>
+      <p>The Association of Civil Engineering Students (ACES) at Kenyatta University is a dynamic student-led organization committed to enhancing the academic and professional experiences of civil engineering students. Launched with the vision of bridging the gap between academic knowledge and practical skills, ACES aims to prepare students for successful careers in the field of Civil Engineering.</p>
+    </section>
+
+    <section class="card">
+      <h2>Vision</h2>
+      <p>To be the leading team of Civil Engineering Students in both academia and the industry through research, capacity building and holistic technical projects.</p>
+    </section>
+
+    <section class="card">
+      <h2>Mission</h2>
+      <p>To collect, disseminate and share information relating to Civil Engineering, all the while ensuring efficient interactions among members and with professionals in the relevant field, in order to provide adequate opportunities for networking and capacity building.</p>
+    </section>
+
+    <section class="card">
+      <h2>Our Growth</h2>
+      <p>ACES KU has grown into a dynamic community of thinkers, doers, and visionaries. The association empowers students through workshops, hands-on training, webinars, and industry collaborations. Each initiative reinforces the values of engineering excellence and prepares students to tackle real-world challenges with confidence and creativity.</p>
+    </section>
+
+    <section class="card">
+      <h2>Our Purpose</h2>
+      <p>ACES KU was founded to create a platform that bridges academia and real-world engineering practice. Over the years, the association has organized industry talks, site visits, mentorship programs, and collaborations with professional bodies. The goal is to see ACES KU become a pillar of student leadership, professional growth, and engineering excellence.</p>
+    </section>
+
+    <section class="card">
+      <h2>Key Programs</h2>
+      <ul>
+        <li><strong>Mentorship Program:</strong> Student-to-student and practitioner mentorship to support growth.</li>
+        <li><strong>Collaborations:</strong> Partnerships with ESA-KU, ACES UON, ASA-KU, Hilti Kenya, and Roads Hub.</li>
+        <li><strong>Projects & Articles:</strong> Innovation-driven initiatives like wastewater management and digital twins research.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <strong style="color:var(--saffron)">ACES-KU</strong>
+        <div style="font-size:0.95rem;color:var(--muted)">Kenyatta University — Association of Civil Engineering Students</div>
+      </div>
+      <div>
+        <div>Contact: <a href="mailto:aceskenyattauniversity@gmail.com">aceskenyattauniversity@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

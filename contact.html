@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ACES-KU Contact</title>
+  <link rel="icon" href="aces.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --aces-green:#0B8043;
+      --saffron:#E69500;
+      --muted:#555;
+      --bg:#fff;
+      --max-width:1100px;
+      font-family:'Poppins','Roboto',sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--muted);line-height:1.6}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+
+    /* Header */
+    header.site-header {
+      background: linear-gradient(90deg, var(--aces-green) 0%, var(--saffron) 100%);
+      color:#fff;
+      height:70px;
+    }
+    .topbar{display:flex;align-items:center;justify-content:space-between;height:100%}
+    .brand{display:flex;align-items:center;gap:0.75rem}
+    .brand img{height:48px;width:48px;background:#fff;border-radius:8px;padding:4px}
+    .brand div{display:flex;flex-direction:column}
+    .brand h1{margin:0;font-size:1.15rem;font-weight:700;color:#fff}
+    .brand span{font-size:0.85rem;color:#fff}
+    nav ul{list-style:none;display:flex;gap:0.5rem;margin:0;padding:0}
+    nav a{color:#fff;text-decoration:none;padding:0.5rem 0.65rem;border-radius:8px;font-weight:500}
+    nav a:hover{background:rgba(255,255,255,0.18);color:var(--saffron)}
+    nav a.active{background:rgba(255,255,255,0.22)}
+
+    /* Hero */
+    .hero{position:relative;margin-bottom:1.5rem}
+    .hero img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+    .hero-text{position:absolute;bottom:20px;left:30px;color:#fff;background:rgba(0,0,0,0.55);padding:0.75rem 1rem;border-radius:8px}
+    .hero-text h2{margin:0;color:#E69500}
+
+    /* Contact cards */
+    .contacts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;margin-top:1.5rem}
+    .contact-card{background:#fff;border-radius:10px;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,0.05);display:flex;flex-direction:column;align-items:center;text-align:center}
+    .contact-card h3{margin:0.5rem 0;color:var(--aces-green)}
+    .contact-card p{font-size:0.95rem;color:#333;margin:0.25rem 0}
+    .contact-card a{color:var(--saffron);text-decoration:none;font-weight:600}
+
+    /* Footer */
+    footer.site-footer{background:#0f0f0f;color:#ddd;padding:1.25rem 0;margin-top:2rem}
+    footer a{color:var(--saffron);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <div class="brand">
+        <img src="aces.png" alt="ACES-KU logo" />
+        <div>
+          <h1>ACES-KU</h1>
+          <span>Association of Civil Engineering Students</span>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="executives.html">Executive Committee</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="contact-banner.jpg" alt="Contact Banner">
+      <div class="hero-text">
+        <h2>Contact ACES-KU</h2>
+      </div>
+    </section>
+
+    <!-- Executive Contacts -->
+    <section class="contacts-grid">
+      <div class="contact-card">
+        <h3>President: Duncan Wasike</h3>
+        <p>Email: <a href="mailto:duncan.wasike@ku.ac.ke">duncan.wasike@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Deputy President: Antony Owino</h3>
+        <p>Email: <a href="mailto:antony.owino@ku.ac.ke">antony.owino@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Finance Secretary: Abdikafi Abdi Mohamed</h3>
+        <p>Email: <a href="mailto:abdikafi.abdi@ku.ac.ke">abdikafi.abdi@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Secretary General: Rodriques Quintone Amoth</h3>
+        <p>Email: <a href="mailto:rodriques.amoth@ku.ac.ke">rodriques.amoth@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Organising Secretary: Williams Otieno Ochieng</h3>
+        <p>Email: <a href="mailto:williams.ochieng@ku.ac.ke">williams.ochieng@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Deputy Organising Secretary: Kelvin Musembi Reuben</h3>
+        <p>Email: <a href="mailto:kelvin.reuben@ku.ac.ke">kelvin.reuben@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Project Coordinator: Michael Owiti</h3>
+        <p>Email: <a href="mailto:michael.owiti@ku.ac.ke">michael.owiti@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Deputy Project Coordinator: Musharraf Abdullahi Daud</h3>
+        <p>Email: <a href="mailto:musharraf.daud@ku.ac.ke">musharraf.daud@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Welfare Secretary: Fellistus Gacheri</h3>
+        <p>Email: <a href="mailto:fellistus.gacheri@ku.ac.ke">fellistus.gacheri@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Publicity Secretary: Anita Gitahi</h3>
+        <p>Email: <a href="mailto:anita.gitahi@ku.ac.ke">anita.gitahi@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Publicity Secretary: Jeff Kemboi</h3>
+        <p>Email: <a href="mailto:jeff.kemboi@ku.ac.ke">jeff.kemboi@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Publicity Secretary: Amos Bahati</h3>
+        <p>Email: <a href="mailto:amos.bahati@ku.ac.ke">amos.bahati@ku.ac.ke</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Association Email</h3>
+        <p>Email: <a href="mailto:aceskenyattauniversity@gmail.com">aceskenyattauniversity@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <strong style="color:#E69500">ACES-KU</strong>
+        <div style="font-size:0.95rem;color:var(--muted)">Kenyatta University — Civil Engineering Students</div>
+      </div>
+      <div>
+        <div>Contact: <a href="mailto:aceskenyattauniversity@gmail.com">aceskenyattauniversity@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

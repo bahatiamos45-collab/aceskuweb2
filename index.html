@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ACES-KU — Association of Civil Engineering Students</title>
+  <link rel="icon" href="aces.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --aces-green: #0B8043;
+      --saffron: #FFA500;
+      --muted: #555;
+      --bg: #ffffff;
+      --max-width: 1100px;
+      font-family: 'Poppins','Roboto',sans-serif;
+    }
+
+    body{margin:0;background:var(--bg);color:var(--muted);line-height:1.6}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+
+    header.site-header{background:linear-gradient(90deg,var(--aces-green) 0%, var(--saffron) 100%);color:#fff}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+    .brand{display:flex;align-items:center;gap:0.75rem}
+    .brand img{height:48px;width:48px;background:#fff;border-radius:8px;padding:4px}
+    .brand h1{margin:0;font-size:1.15rem;font-weight:700;color:#fff}
+    nav ul{list-style:none;display:flex;gap:0.5rem;margin:0;padding:0}
+    nav a{color:#fff;text-decoration:none;padding:0.5rem 0.65rem;border-radius:8px;font-weight:500}
+    nav a:hover{background:rgba(255,255,255,0.2);color:var(--saffron)}
+    nav a.active{background:rgba(255,255,255,0.25)}
+
+    .hero{padding:3rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:2rem}
+    .hero-card{background:#fff;padding:1.5rem;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,0.06);flex:1;min-width:280px}
+    .hero-card h2{margin:0 0 .5rem;color:var(--aces-green)}
+    .hero-card p{margin:0 0 1rem;color:var(--muted)}
+    .hero img{flex:1;max-width:500px;width:100%;border-radius:16px;object-fit:cover}
+
+    .btn{padding:0.6rem 0.95rem;border-radius:10px;text-decoration:none;font-weight:600;display:inline-block;margin-right:0.5rem;margin-top:0.5rem}
+    .btn-primary{background:var(--saffron);color:#111}
+    .btn-primary:hover{background:#ffb733}
+    .btn-secondary{border:2px solid var(--aces-green);color:var(--aces-green)}
+    .btn-secondary:hover{background:var(--aces-green);color:#fff}
+
+    .quick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1rem}
+    .card{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .card h3{margin:0 0 .5rem;color:var(--aces-green)}
+
+    section{margin-top:2.5rem}
+
+    footer.site-footer{background:#0f0f0f;color:#ddd;padding:1.25rem 0;margin-top:2rem}
+    footer a{color:var(--saffron);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <div class="brand">
+        <img src="aces.png" alt="ACES-KU logo">
+        <div>
+          <h1>ACES-KU</h1>
+          <div style="font-size:0.85rem;color:#fff">Association of Civil Engineering Students</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="executives.html">Executive Committee</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Welcome to ACES-KU</h2>
+        <p>The Association of Civil Engineering Students at Kenyatta University is a vibrant hub of innovation, learning, and collaboration. We bring together students who are passionate about engineering and eager to shape the future of infrastructure and technology.</p>
+        <a href="about.html" class="btn btn-primary">Discover Who We Are</a>
+        <a href="events.html" class="btn btn-secondary">See What We Do</a>
+        <a href="contact.html" class="btn btn-primary">Get Involved</a>
+      </div>
+      <img src="aces100.jpg" alt="ACES-KU Members">
+    </section>
+
+    <!-- What We Do -->
+    <section>
+      <div class="quick-grid">
+        <div class="card">
+          <h3>Mentorship</h3>
+          <p>Guiding students through academic and professional growth with peer and industry mentors.</p>
+        </div>
+        <div class="card">
+          <h3>Innovation</h3>
+          <p>Driving creative projects and research that solve real-world engineering challenges.</p>
+        </div>
+        <div class="card">
+          <h3>Collaborations</h3>
+          <p>Building strong networks with other universities, companies, and professional bodies.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Join -->
+    <section>
+      <div class="card">
+        <h2>Why Join ACES-KU?</h2>
+        <p>ACES-KU is more than just a student association — it is a launchpad for future civil engineers. Members gain access to workshops, networking opportunities, industry exposure, and leadership development. Joining ACES means being part of a community that inspires excellence and empowers you to make a difference.</p>
+        <a href="contact.html" class="btn btn-primary">Get Involved</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <strong style="color:var(--saffron)">ACES-KU</strong>
+        <div style="font-size:0.95rem;color:var(--muted)">Kenyatta University — Civil Engineering Students</div>
+      </div>
+      <div>
+        <div>Contact: <a href="mailto:aceskenyattauniversity@gmail.com">aceskenyattauniversity@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
